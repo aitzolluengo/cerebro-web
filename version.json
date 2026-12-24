@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/aitzolluengo/cerebro-web/releases/download/v1.0.1/Cerebro-Setup.exe",
+  "sha256": "cddaf3f0ecab81f35f562fe3411e54d7ebead8768afd856c0686557908ea5890",
+  "tamano": 126874153,
+  "notas": [
+    "Avisador discreto de nuevas versiones en Ajustes",
+    "Soporte de código de invitación al vincular el buzón móvil",
+    "Mejoras en la estabilidad del servidor local y PWA"
+  ]
+}
