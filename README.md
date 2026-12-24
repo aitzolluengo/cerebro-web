@@ -13,6 +13,7 @@ Este repositorio solo sirve para distribuir la aplicación. No contiene su códi
 | --- | --- |
 | `index.html` | La web completa, en un solo archivo y sin recursos externos |
 | `version.json` | Manifiesto que lee el avisador de actualizaciones de la app |
+| `guia-cerebro.mp4`, `guia-poster.jpg` | Vídeo explicativo paso a paso (55 s) y su portada |
 | `LICENCIAS.txt` | Licencias del software de terceros que incluye el instalador |
 | `apple-touch-icon.png`, `icon-512.png` | Iconos |
 | `.nojekyll` | Hace que GitHub Pages sirva los archivos tal cual |

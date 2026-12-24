@@ -108,6 +108,11 @@ h3{font-weight:600;font-size:21px;line-height:1.3;letter-spacing:-.014em}
 .pasos li::before{content:"";position:absolute;top:-44px;left:0;width:3px;height:32px;background:var(--ac)}
 .pasos .num{margin-inline-end:.5em;color:var(--ac-x);font-weight:500}
 code{font-size:.9em;overflow-wrap:anywhere}
+.guia{margin-top:clamp(40px,5vw,60px);padding-top:clamp(28px,3.5vw,44px);border-top:1px solid var(--l1)}
+.guia-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:18px}
+.guia-cab p{color:var(--t2);font-size:16px}
+.guia-marco{border-radius:var(--r3);overflow:hidden;background:#050609;box-shadow:0 0 0 1px var(--l2),0 32px 64px -28px #000}
+.guia-marco video{display:block;width:100%;aspect-ratio:16/9;background:#050609}
 
 /* Aviso de Windows */
 .aviso{background:var(--sup)}
@@ -216,6 +221,17 @@ footer .nota{margin-top:24px;max-width:70ch}
     <li><h3><span class="num">2</span>Elige tu carpeta</h3><p class="t">Puede ser una carpeta nueva o tu bóveda de Obsidian. Ahí se guarda todo.</p></li>
     <li><h3><span class="num">3</span>Pega un enlace o arrastra un archivo</h3><p class="t">Un vídeo de YouTube o TikTok, un PDF o un EPUB. Después, busca cualquier frase que contenga.</p></li>
   </ol>
+  <div class="guia" id="guia">
+    <div class="guia-cab">
+      <h3>Guía rápida en vídeo (55 s)</h3>
+      <p>Cómo instalarlo en Windows, vincular Telegram en el móvil y usarlo a diario.</p>
+    </div>
+    <div class="guia-marco">
+      <video controls playsinline preload="metadata" poster="guia-poster.jpg" aria-label="Guía paso a paso para instalar y usar Cerebro">
+        <source src="guia-cerebro.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
 </div></section>
 
 <section class="aviso" id="aviso"><div class="ancho">
