@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "fecha": "2026-12-24",
-  "url": "https://github.com/aitzolluengo/cerebro-web/releases/download/v1.0.1/Cerebro-Setup.exe",
-  "sha256": "cddaf3f0ecab81f35f562fe3411e54d7ebead8768afd856c0686557908ea5890",
-  "tamano": 126874153,
+  "version": "1.1.0",
+  "fecha": "2026-12-26",
+  "url": "https://github.com/aitzolluengo/cerebro-web/releases/download/v1.1.0/Cerebro-Setup.exe",
+  "sha256": "52dbe22271c0cc356aaeb633d578cb7b0238d4e83f6a5d49e0de4197de342496",
+  "tamano": 131850132,
   "notas": [
-    "Avisador discreto de nuevas versiones en Ajustes",
-    "Soporte de código de invitación al vincular el buzón móvil",
-    "Mejoras en la estabilidad del servidor local y PWA"
+    "Nueva interfaz v11 Futuro con Observatorio interactivo y tema papel",
+    "Modo Libro y Kindle a pantalla completa con paso de página a un toque",
+    "Sincronización segura con tu espejo móvil 24/7"
   ]
 }
